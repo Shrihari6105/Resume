@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>
+        
+    </title>
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.5.1/github-markdown-light.min.css"
+        integrity="sha512-Pmhg2i/F7+5+7SsdoUqKeH7UAZoVMYb1sxGOoJ0jWXAEHP0XV2H4CITyK267eHWp2jpj7rtqWNkmEOw1tNyYpg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.12/dist/katex.min.css" integrity="sha384-PDbUeNCuE6bOPudPOgFyIUEy3UJawJVwr3XlGO90FIuf5qNIoTLSgOJo/dC2ZXV/" crossorigin="anonymous">
+
+    <!-- The loading of KaTeX is deferred to speed up page rendering -->
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.12/dist/katex.min.js" integrity="sha384-VkqWq8xtm5YQk1BBXczQ8/Sx+DlCzF8cuS43bZwmtVXzRFtyLTqTCdP7MKmKo+KN" crossorigin="anonymous"></script>
+
+    <!-- To automatically render math in text elements, include the auto-render extension: -->
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.12/dist/contrib/auto-render.min.js" integrity="sha384-hCXGrW6PitJEwbkoStFjeJxv+fSOOQKOPbJxSfM6G5sWZjAyWhXiTIIAmQqnlLlh" crossorigin="anonymous"
+        onload="renderMathInElement(document.body, {delimiters: [{ left: '$$',  right: '$$',  display: false }]});"></script>
+    <style>
+        .markdown-body {
+            box-sizing: border-box;
+            min-width: 200px;
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 45px;
+        }
+
+        @media (max-width: 767px) {
+            .markdown-body {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <article class="markdown-body">
+        <h1>&lt;<cv.name>&gt;'s CV</h1>
+        <p>((<em> if cv.phone </em>))
+        - Phone: &lt;<cv.phone|replace("tel:", "")|replace("-"," ")>&gt;
+        ((<em> endif </em>))
+        ((<em> if cv.email </em>))
+        - Email: <a href="mailto:&lt;&lt;cv.email&gt;&gt;">&lt;<cv.email>&gt;</a>
+        ((<em> endif </em>))
+        ((<em> if cv.location </em>))
+        - Location: &lt;<cv.location>&gt;
+        ((<em> endif </em>))
+        ((<em> if cv.website </em>))
+        - Website: <a href="&lt;&lt;cv.website&gt;&gt;">&lt;<cv.website|replace("https://","")|replace("/","")>&gt;</a>
+        ((<em> endif </em>))
+        ((<em> if cv.social_networks </em>))
+            ((<em> for network in cv.social_networks </em>))
+        - &lt;<network.network>&gt;: <a href="&lt;&lt;network.url&gt;&gt;">&lt;<network.username>&gt;</a>
+            ((<em> endfor </em>))
+        ((<em> endif </em>))</p>
+        <h1>&lt;<section_title>&gt;</h1>
+        <p>Pre-Final Year BTech student in Computer Science (Information Security) at VIT Vellore (CGPA: 8.66), with hands-on experience in penetration testing, vulnerability assessment, and application security from both academic projects and an industry internship. Completed IBM Cybersecurity Analyst Professional Certification and delivered a full OWASP-aligned VAPT engagement on a production SaaS platform. Targeting roles in offensive security, threat analysis, or secure systems development.</p>
+        <h1>&lt;<section_title>&gt;</h1>
+        <p><strong>Languages:</strong> Python, Java, C, C++, SQL</p>
+        <p><strong>Offensive Security:</strong> VAPT, OWASP WSTG/API Top 10, Auth &amp; Session Testing (JWT), BOLA/BFLA, Privilege Escalation, SQLi, XSS, SSRF</p>
+        <p><strong>Defensive Security:</strong> Network Security, IDS/IPS, Firewall Design, Threat Analysis, RBAC/ABAC, CVSS v3.1 Scoring</p>
+        <p><strong>Security Tools:</strong> Burp Suite, Nmap, Metasploit, OpenVAS, Wireshark, Scapy, Gobuster, Dirsearch</p>
+        <p><strong>Data &amp; QA:</strong> Tableau, SQL (CTEs, Window Functions), Functional Testing</p>
+        <h1>&lt;<section_title>&gt;</h1>
+        <h2><strong>Cybersecurity &amp; Data Analytics Intern</strong>, Vyastics Technologies -- On-Site</h2>
+        <p>May 2026 – June 2026</p>
+        <ul>
+        <li>
+        <p>Led a multi-phase VAPT of a SaaS document-signing platform (OWASP WSTG/API Top 10), chaining an auth weakness into a critical-impact exploit with full reproduction evidence.</p>
+        </li>
+        <li>
+        <p>Tested auth/session (JWT, rate limiting), authorization (BOLA/BFLA, multi-tenant isolation), and API/file/webhook surfaces with Burp Suite, Nmap, OpenVAS, and Gobuster.</p>
+        </li>
+        <li>
+        <p>Executed functional QA across 7 products with detailed defect documentation.</p>
+        </li>
+        <li>
+        <p>Wrote analytical SQL on a database using CTEs and window functions (RANK, LAG, NTILE) for revenue and customer segmentation analysis.</p>
+        </li>
+        <li>
+        <p>Built Tableau BI dashboards, including a 3-page healthcare finance dashboard and a payroll dashboard with custom attendance/overtime/TDS logic.</p>
+        </li>
+        <li>
+        <p><a href="https://shrihari6105.github.io/Healthcare-Finance-Dashboard/"><em>Dashboard Link</em></a></p>
+        </li>
+        </ul>
+        <h1>&lt;<section_title>&gt;</h1>
+        <h2><strong>VIT Vellore</strong>, Computer Science (Information Security)</h2>
+        <p><em>BTech</em></p>
+        <p>2023 – 2027</p>
+        <ul>
+        <li>CGPA: 8.66/10.0 (till 6th Sem)</li>
+        </ul>
+        <h2><strong>Chettinad Vidyashram</strong>, Computer Science</h2>
+        <p><em>XII</em></p>
+        <p>2023</p>
+        <ul>
+        <li>JEE Main Percentile: 95.75% | CBSE Class 12: 93%</li>
+        </ul>
+        <h2><strong>Dr. C. L. Metha Sishya OMR</strong>, ICSE</h2>
+        <p><em>X</em></p>
+        <p>2021</p>
+        <ul>
+        <li>ICSE Board Exam Class 10 Percentage: 93%</li>
+        </ul>
+        <h1>&lt;<section_title>&gt;</h1>
+        <h2><strong>IBM Cyber Security Analyst Professional Certificate</strong></h2>
+        <p>June 2025</p>
+        <p>Covers network security, penetration testing, incident response, SIEM tools, and compliance frameworks.</p>
+        <ul>
+        <li><a href="https://courses.vit.skillsnetwork.site/certificates/382eeecef72f44a7870255b9f7cd5df1"><em>View Certificate</em></a></li>
+        </ul>
+        <h1>&lt;<section_title>&gt;</h1>
+        <h2><strong>Exploitation Using Metasploit</strong></h2>
+        <p>Jan 2025</p>
+        <p>End-to-end penetration test against a Metasploitable2 target on Kali Linux, covering reconnaissance through post-exploitation.</p>
+        <ul>
+        <li>Exploited the UnrealIRCd backdoor (CVE-2010-2075) via Metasploit to gain root shell access, then extracted password hashes and established SSH/Netcat persistence. <a href="https://github.com/Shrihari6105/Exploitation-Using-Metasploit/blob/main/docs/IBM%20Project.pdf"><em>Report</em></a></li>
+        </ul>
+        <h2><strong>HTTP Request Integrity Verification Using HMAC</strong></h2>
+        <p>Jan 2026</p>
+        <p>Demonstrated HTTP parameter tampering via Burp Suite and built a Flask server defending against it using HMAC-SHA256 request signing.</p>
+        <ul>
+        <li>Built a secure Flask backend using HMAC-SHA256 with constant-time comparison to verify request integrity and block timing attacks. <a href="https://github.com/Shrihari6105/HMAC-Integrity-Demo"><em>Github</em></a></li>
+        </ul>
+        <h2><strong>Travel Booking Website</strong></h2>
+        <p>Jan 2024</p>
+        <p>Full-stack travel portal built with HTML, CSS, and JavaScript supporting multi-modal reservations.</p>
+        <ul>
+        <li>Built a multi-page booking flow for flights, trains, buses, and hotels with client-side authentication. <a href="https://travel-booking-website-ten.vercel.app/"><em>Website</em></a></li>
+        </ul>
+        <h1>&lt;<section_title>&gt;</h1>
+        <h2><strong>Core Member</strong>, Nature Club, VIT</h2>
+        <p>Jan 2025 – present</p>
+        <ul>
+        <li>Documented campus biodiversity through macro photography and volunteered in ecology awareness initiatives over 1+ year.</li>
+        </ul>
+    </article>
+</body>
+
+</html>
